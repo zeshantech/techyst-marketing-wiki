@@ -1,29 +1,27 @@
-﻿Source file <code>README.md</code>
+# Techyst Marketing Wiki
 
+A lightweight workspace for **Daniyal Shakeel's personal brand** and a small amount of Techyst marketing.
 
-# Techyst Marketing LLM Wiki
+**Focus:** LinkedIn posts, content ideas, hooks, captions, visual briefs, and basic content planning around AI, real estate, and construction.
 
+- Website: https://techyst.net/
+- LinkedIn: https://www.linkedin.com/in/daniyalshakil
 
-2026-12-07 PKT — Drive-only wiki workflow confirmed by Zeeshan in Dot chat. Migration is complete. Read and update both Techyst wikis in Google Drive only. Notion is for CRM, leads, and tasks only; do not use its wiki for recovery. The Notion references below are historical. Use the Drive copy of AGENTS.md and report any missing material without opening the Notion wiki.
+## Start here
 
+1. Read [AGENTS.md](AGENTS.md) for the working rules.
+2. Read [index.md](index.md) to find the current content.
+3. Check [marketing/STATUS.md](marketing/STATUS.md) before continuing ongoing work.
+4. Use [marketing/CONTENT_GUIDE.md](marketing/CONTENT_GUIDE.md) when writing posts or planning visuals.
 
-Marketing memory for Daniyal Shakeel's personal LinkedIn brand (AI for Real Estate & Construction).
+## Scope
 
+This repository is **marketing only**. It is not the Techyst Business Wiki and must not become a home for company operations, internal business knowledge, technical/product documentation, CRM, sales pipelines, or outreach operations.
 
-- Agents: start with <mention url="https://app.notion.com/p/42c96ae28a158152bf41ce3de79a3c3f">AGENTS.md</mention>.
-- Humans: start with <mention url="https://app.notion.com/p/42c96ae28a1581338f4bdaae46d046c7">index.md</mention> and <mention url="https://app.notion.com/p/42c96ae28a15810e9d00f0d8d34a6160">wiki/status.md</mention>.
+Keep it simple. Add a page only when it helps with posts or practical marketing work.
 
+## Source and migration
 
-```javascript
-AGENTS.md / CLAUDE.md / GEMINI.md   schema (how to work here)
-index.md                            catalog of wiki pages
-log.md                              append-only history
-wiki/                               maintained knowledge (agents write, you read)
-raw/                                immutable sources: docs, notes, images, scripts
-```
+Google Drive remains the preserved source archive until the GitHub migration is verified. Do not delete or alter original Drive materials during migration. Only mark a source as migrated after its GitHub copy has been checked.
 
-
-To switch agents: open this folder in the new tool and say "read [AGENTS.md](http://AGENTS.md) and continue".
-
-
-Original Notion page: https://app.notion.com/p/42c96ae28a1581f69eddf83ed6282a10
+Last updated: 2026-12-18 (PKT)
